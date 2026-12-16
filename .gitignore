@@ -1,0 +1,5 @@
+.env
+out/
+fora/
+__pycache__/
+*.pyc
