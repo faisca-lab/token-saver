@@ -1,0 +1,10 @@
+[
+  {"id":"decision", "en":"The team chose the blue theme.", "pt":"A equipe escolheu o tema azul."},
+  {"id":"limit", "en":"The batch limit is 240 records.", "pt":"O limite do lote é de 240 registros."},
+  {"id":"timeout", "en":"The timeout is 15 seconds.", "pt":"O tempo limite é de 15 segundos."},
+  {"id":"source", "en":"The source file is data/input.csv.", "pt":"O arquivo de origem é data/input.csv."},
+  {"id":"output", "en":"The output file is reports/summary.json.", "pt":"O arquivo de saída é reports/summary.json."},
+  {"id":"tests", "en":"The parser tests passed.", "pt":"Os testes do parser passaram."},
+  {"id":"pending", "en":"The retry logic still needs a test.", "pt":"A lógica de repetição ainda precisa de um teste."},
+  {"id":"next", "en":"Next, compare the report with the fixture.", "pt":"Depois, compare o relatório com a amostra de teste."}
+]
