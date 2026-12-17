@@ -31,7 +31,7 @@ the text:
 | [what-fills-context](rooms/what-fills-context/) | What fills an AI coding session's context? | What weighs is how long things stay in context, not rewriting. Editing instead of rewriting is still right, but saves little. |
 | [output-size](rooms/output-size/) | How big a command output is worth filtering? | Filter the middle range (roughly 5 to 30 KB) to a file and read only the failures and the last lines. |
 | [effort](rooms/effort/) | Does high reasoning effort pay off over medium on small tasks? | Medium for routine work. Change effort right after a `/clear`, not mid-conversation. |
-| [text-format](rooms/text-format/) | Does the form of the text (English, JSON, abbreviations) save tokens? | In one GPT-4o handoff, format changed token counts by more than 14%; the Claude finding that scripted compression can damage data still warrants caution. |
+| [text-format](rooms/text-format/) | Does the form of the text (English, JSON, abbreviations) save tokens? | Habits save far more than formats. Do not compress text by script. On GPT-4o (one synthetic handoff), JSON cost 69% more than English prose: prefer plain prose. |
 | [handoff](rooms/handoff/) | How should one conversation hand its work to the next? | A handoff carries what is in progress and where, the errors fixed and the user's requests with their state; it does not repeat results. |
 | [base-and-helpers](rooms/base-and-helpers/) | What does a session cost before any work, and what do helper sessions cost? | No subagents or child sessions by habit; when one is needed, a small model. Trimming connectors helps a little. |
 
