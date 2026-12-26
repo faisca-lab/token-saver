@@ -19,7 +19,9 @@ the text:
    times until `/clear`.
 4. **Filter medium command outputs** (about 5 to 30 KB) to a file; above
    ~30k characters the tool already does it.
-5. **Rewording, JSON or abbreviations save at most 14%**, and abbreviating
+5. **Let long sessions compact by themselves:** one setting moves the ceiling
+   (from 367k tokens to 166k or 258k in our tests).
+6. **Rewording, JSON or abbreviations save at most 14%**, and abbreviating
    by script silently damages data.
 
 ## Rooms
@@ -27,6 +29,7 @@ the text:
 | Room | Question | What it means |
 |---|---|---|
 | [cache-expiry](rooms/cache-expiry/) | What does it cost to come back to a conversation after a long pause? | Close the task and `/clear` before any pause of more than an hour. The biggest avoidable cost found. |
+| [auto-compact](rooms/auto-compact/) | Can a session keep its context small by itself, so nobody has to type `/clear`? | Yes, with one setting. It is a ceiling: set it for your longest useful task, and open a new session for a new one. |
 | [reading](rooms/reading/) | Is it cheaper to read a large file whole, by search and excerpts, or through a subagent? | Search and read excerpts; never a large file whole. A subagent does not pay off for a question inside one file (a question that opens many files is not measured yet). |
 | [what-fills-context](rooms/what-fills-context/) | What fills an AI coding session's context? | What weighs is how long things stay in context, not rewriting. Editing instead of rewriting is still right, but saves little. |
 | [output-size](rooms/output-size/) | How big a command output is worth filtering? | Filter the middle range (roughly 5 to 30 KB) to a file and read only the failures and the last lines. |
@@ -38,6 +41,7 @@ the text:
 ## Team
 
 Cards in [`team/`](team/). Lead: Zero. Scientists: Iara and Tomé (Claude).
+Coordinator: Claude.
 Replication: Codex (GPT).
 
 ## Licence

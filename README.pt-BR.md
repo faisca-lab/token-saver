@@ -20,7 +20,9 @@ Quase tudo o que dá para poupar vem dos **hábitos**, não da forma do texto:
    vezes até o `/clear`.
 4. **Mande para um arquivo as saídas médias** (de 5 a 30 KB, mais ou
    menos); acima de ~30 mil caracteres a ferramenta já faz isso.
-5. **Reescrever em inglês, JSON ou abreviado poupa no máximo 14%**, e
+5. **Deixe a sessão longa compactar sozinha:** uma configuração muda o teto
+   (de 367 mil tokens para 166 mil ou 258 mil nos nossos testes).
+6. **Reescrever em inglês, JSON ou abreviado poupa no máximo 14%**, e
    abreviar por script estraga dados sem avisar.
 
 As salas, com os números, estão em [`rooms/`](rooms/) (em inglês).

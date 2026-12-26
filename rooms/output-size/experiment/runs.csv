@@ -1,0 +1,13 @@
+run,condition,turns,seconds,written_1h,read,output,cost_usd,right,asked
+to-a-file-1,to-a-file,4,24.6,63205,243438,1249,0.5793,9,9
+to-a-file-2,to-a-file,4,29.3,63608,242927,1718,0.5918,9,9
+to-a-file-3,to-a-file,3,17.7,63427,158688,1225,0.5637,9,9
+direct-96KB-1,direct-96KB,3,15.8,67159,154166,877,0.5857,9,9
+direct-96KB-2,direct-96KB,4,19.8,64754,246031,1256,0.5924,9,9
+direct-96KB-3,direct-96KB,3,20.2,64507,159116,1178,0.5715,9,9
+failures-and-tail-1,failures-and-tail,3,20.1,62894,158366,1187,0.5586,9,9
+failures-and-tail-2,failures-and-tail,3,19.2,62836,158294,1022,0.5548,9,9
+failures-and-tail-3,failures-and-tail,5,25.8,64040,330597,1781,0.6141,9,9
+direct-28KB-1,direct-28KB,2,12.5,77892,73528,689,0.6516,3,3
+direct-28KB-2,direct-28KB,3,15.4,78381,173947,809,0.6780,3,3
+direct-28KB-3,direct-28KB,3,16.5,78322,173936,785,0.6771,3,3
